@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><script>window.__V0_SANDBOX_ID__="sb-5xvmaz9gsgmv";window.__V0_CHAT_ID__="AT3DA13BrOQ";window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function v3(e){let t=Symbol.for("__next_dev_bridge_runtime_observer__"),r=window[t],n=e||{},i=n.messageType||"next-dev-bridge:runtime",a=n.readyMessageType||"next-dev-bridge:runtime-ready",o=n.resetMessageType||"next-dev-bridge:runtime-reset",s=n.targetOrigin||"*",u=!1!==n.isAppDirectory,l="string"==typeof n.sourceMapEndpoint&&n.sourceMapEndpoint?n.sourceMapEndpoint:"",c="string"==typeof n.sourceMapFrameRoot&&n.sourceMapFrameRoot?n.sourceMapFrameRoot.replace(/\/+$/,""):"";if(r)return void f(a,{existing:!0,href:window.location.href,windowId:r.windowId});let d=1,p=`${Date.now()}-${Math.random().toString(36).slice(2)}`,h={errors:[]};function f(e,t){window.parent!==window&&window.parent.postMessage({type:e,...t},s)}async function m(e){let t={...e,id:d++,severity:"recoverable",at:new Date().toISOString()};h.errors=[...h.errors,t],f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}),l&&w(t).then(e=>{h.errors.some(e=>e.id===t.id)&&(t.mapped=e,h.errors=h.errors.map(e=>e.id===t.id?t:e),f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}))}).catch(()=>{})}function g(){0!==h.errors.length&&(h.errors=[],f(i,{event:{type:"runtime:cleared",errors:[]},state:h,href:window.location.href,windowId:p}))}function v(e){var t,r,n,i,a;let o,s,u,l;m((o=_((t=e).error,t.message||"Uncaught error"),s=t.filename||void 0,u=U(t.lineno),l=U(t.colno),{source:"error",name:o.name,message:o.message,stack:o.stack||(r=o.message,n=s,i=u,a=l,n&&i&&a?`${r}
+    at <anonymous> (${n}:${i}:${a})`:""),filename:s,line:u,column:l}))}function y(e){let t;m({source:"unhandledrejection",name:(t=_(e.reason,"Unhandled promise rejection")).name,message:t.message,stack:t.stack})}function b(e){let t=e.data;t&&"object"==typeof t&&t.type===o&&g()}function _(e,t){return e instanceof Error?{name:e.name||"Error",message:e.message||t,stack:e.stack||""}:e&&"object"==typeof e?{name:"string"==typeof e.name?e.name:"Error",message:"string"==typeof e.message?e.message:function(e){try{return JSON.stringify(e)}catch{return""}}(e)||t,stack:"string"==typeof e.stack?e.stack:""}:{name:"Error",message:"string"==typeof e?e:null==e?t:String(e),stack:""}}async function w(e){var t,r;let n=(t=String(e.stack).split("\n").map(j).filter(Boolean),r=e.filename,t.map(e=>({...e,file:function(e,t){var r,n;if("string"!=typeof e||0===e.length)return;let i=A(e);if(i)return O(i);if(r=e,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(r))return e;if(t&&N(t)===N(e)){let e=A(t);return e?O(e):t}let a=e.startsWith("_next/")?`/${e}`:e;return a.startsWith("/_next/")?O(a):!(n=a).includes("/")&&n.endsWith(".js")&&(n.startsWith("_")||n.includes("._.")||n.startsWith("node_modules_")||n.startsWith("turbopack-"))?O(`/_next/static/chunks/${a}`):e}(e.file,r)})));return{message:e.message,stack:e.stack,frames:n,mappedFrames:n.length>0?await x(n):[]}}async function x(e){let t=function(e){let t=[],r=new Set;for(let n of(k(t,r,e),[R,I,P])){let i=function(e,t){let r=!1,n=e.map(e=>{if("string"!=typeof e.file)return e;let n=t(e.file);return n&&n!==e.file?(r=!0,{...e,file:n}):e});return r?n:null}(e,n);i&&k(t,r,i)}return t}(e),r=null;for(let n of t){let t=await E(n);if(function(e){for(let n of e){var t,r;let e=D(t=n)&&"fulfilled"===t.status&&D(t.value)&&D(t.value.originalStackFrame)?t.value.originalStackFrame:null;if(!e||!0===e.ignored)continue;let i="string"!=typeof(r=e.file)?"":r.trim();if(!(!i||function(e){let t=C(e);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(t)||t.includes("/next/dist/compiled/")}(i)))return!0}return!1}(t.mappedFrames))return S(e,t.mappedFrames);if(r=t.mappedFrames,!t.shouldTryNextVariant)break}return r??$(e,"No stack frames to map.")}async function E(e){try{let t=function(e){try{return new URL(e,window.location.href).origin!==window.location.origin}catch{return!1}}(l),r={body:JSON.stringify({frames:e,isServer:!1,isEdgeServer:!1,isAppDirectory:u,sourceOrigin:window.location.origin}),cache:"no-store",credentials:t?"omit":"same-origin",method:"POST",mode:t?"cors":"same-origin"};t||(r.headers={"content-type":"application/json"});let n=await fetch(l,{...r});if(!n.ok||204===n.status){let t=await n.text().catch(()=>"");return{mappedFrames:$(e,t||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let i=await n.json();if(!Array.isArray(i))return{mappedFrames:$(e,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:S(e,i),shouldTryNextVariant:!0}}catch(t){return{mappedFrames:$(e,t instanceof Error?t.message:String(t)),shouldTryNextVariant:!1}}}function S(e,t){return e.map((e,r)=>t[r]||{status:"rejected",reason:"No original stack frame response for frame."})}function $(e,t){return e.map(()=>({status:"rejected",reason:t}))}function k(e,t,r){let n=JSON.stringify(r.map(e=>e.file));t.has(n)||(t.add(n),e.push(r))}function O(e){return c?`${c}/${e.replace(/^\/_next\/static\/?/,"")}`:e}function R(e){let t=T(e);return t?`.next/dev/static/${t.replace(/^\/_next\/static\/?/,"")}`:null}function I(e){let t=T(e);return t?t.replace(/^\/+/,""):null}function P(e){let t=T(e);if(!t)return null;try{return new URL(t,window.location.origin).href}catch{return null}}function T(e){var t,r;let n,i=C(e);if(i.startsWith("/_next/static/"))return i;let a=(r="/.next/dev/static/",-1===(n=(t=i).indexOf(r))?"":t.slice(n+r.length));return a?`/_next/static/${a}`:""}function A(e){if(e.startsWith("/_next/"))return e;if(e.startsWith("_next/"))return`/${e}`;try{let t=new URL(e);return t.pathname.startsWith("/_next/")?t.pathname:""}catch{return""}}function C(e){try{return new URL(e).pathname}catch{}return e.startsWith("/")?e:`/${e}`}function N(e){return e.split("?")[0].split(/[\\/]/).pop()||e}function D(e){return"object"==typeof e&&null!==e}function j(e){let t=e.trim();if(!t.startsWith("at "))return null;let r=t.slice(3),n="<anonymous>",i=r,a=r.indexOf("("),o=r.endsWith(")")?r.length-1:-1;-1!==a&&-1!==o&&o>a&&(n=r.slice(0,a).trim()||"<anonymous>",i=r.slice(a+1,o));let s=/^(.*):(\d+):(\d+)$/.exec(i);return s?{file:s[1],methodName:n,arguments:[],line1:Number(s[2]),column1:Number(s[3])}:null}function U(e){return"number"==typeof e&&Number.isFinite(e)&&e>0?e:void 0}window.addEventListener("error",v),window.addEventListener("unhandledrejection",y),window.addEventListener("message",b),window[t]={windowId:p,getSnapshot:()=>({errors:h.errors.slice()}),reset:g,stop:function(){window.removeEventListener("error",v),window.removeEventListener("unhandledrejection",y),window.removeEventListener("message",b),delete window[t]}},f(a,{existing:!1,href:window.location.href,windowId:p})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2b1055">
+<title>Surpresa</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  /* ===== CONFIG RÁPIDA ===== */
+  :root{
+    --bg-1:#2b1055;
+    --bg-2:#7b2b8f;
+    --bg-3:#ff8fb1;
+    --ink:#fff5fb;
+    --ink-soft:rgba(255,245,251,.62);
+    --glow:rgba(255,190,220,.55);
+    --radius:28px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+  html,body{height:100%}
+
+  body{
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+    font-family:'Quicksand',system-ui,-apple-system,'Segoe UI',sans-serif;
+    color:var(--ink);
+    text-align:center;
+    background:linear-gradient(160deg,var(--bg-1) 0%,var(--bg-2) 55%,var(--bg-3) 100%);
+    background-attachment:fixed;
+    overflow:hidden;
+    /* Touch otimizado: sem delay de 300ms e sem highlight cinza */
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+    -webkit-text-size-adjust:100%;
+  }
+
+  /* brilho suave de fundo */
+  body::after{
+    content:'';
+    position:fixed;
+    inset:auto -30% -40% -30%;
+    height:70vh;
+    background:radial-gradient(ellipse at 50% 100%,var(--glow),transparent 70%);
+    opacity:.5;
+    pointer-events:none;
+  }
+
+  main{
+    position:relative;
+    z-index:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:28px;
+    width:100%;
+    max-width:420px;
+  }
+
+  /* ===== PRESENTE ===== */
+  .gift{
+    -webkit-appearance:none;
+    appearance:none;
+    border:0;
+    cursor:pointer;
+    display:grid;
+    place-items:center;
+    width:172px;
+    height:172px;
+    border-radius:var(--radius);
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 22px 45px -12px rgba(20,0,40,.65), 0 0 60px -20px var(--glow);
+    backdrop-filter:blur(6px);
+    animation:tremor 2.8s cubic-bezier(.34,.56,.72,.42) infinite, sparkle 2.8s ease-in-out infinite;
+    transition:transform .18s ease, box-shadow .18s ease;
+    position:relative;
+  }
+
+  /* halo cintilante ao redor do presente */
+  .gift::before{
+    content:'';
+    position:absolute;
+    inset:-16px;
+    border-radius:var(--radius);
+    background:radial-gradient(circle at 50% 50%, rgba(255,215,100,.4), transparent 70%);
+    animation:shimmer 2.8s ease-in-out infinite;
+    pointer-events:none;
+  }
+
+  .gift svg{width:120px;height:120px;display:block;filter:drop-shadow(0 10px 18px rgba(30,0,50,.45));position:relative;z-index:1}
+  .gift:active{transform:scale(.94);animation-play-state:paused}
+  .gift:focus-visible{outline:3px solid var(--ink);outline-offset:6px}
+
+  @keyframes tremor{
+    0%,100%{transform:translate(0, 0)}
+    12%{transform:translate(-2px, -1px)}
+    25%{transform:translate(2px, 1px)}
+    37%{transform:translate(-2px, 2px)}
+    50%{transform:translate(2px, -1px)}
+    62%{transform:translate(-1px, 2px)}
+    75%{transform:translate(1px, -2px)}
+    87%{transform:translate(-1px, 1px)}
+  }
+
+  @keyframes sparkle{
+    0%,100%{box-shadow:0 22px 45px -12px rgba(20,0,40,.65), 0 0 60px -20px var(--glow), inset 0 0 8px rgba(255,215,100,0)}
+    50%{box-shadow:0 22px 45px -12px rgba(20,0,40,.75), 0 0 80px -8px var(--glow), inset 0 0 16px rgba(255,215,100,.25)}
+  }
+
+  @keyframes shimmer{
+    0%,100%{opacity:.3;filter:blur(2px)}
+    50%{opacity:.65;filter:blur(8px)}
+  }
+
+  .lid{transform-origin:50% 100%;animation:tilt 3.2s ease-in-out infinite}
+  @keyframes tilt{
+    0%,100%{transform:rotate(0deg) translateY(0)}
+    25%{transform:rotate(-5deg) translateY(-3px)}
+    50%{transform:rotate(0deg) translateY(0)}
+    75%{transform:rotate(-3deg) translateY(-1.5px)}
+  }
+
+  /* ===== TEXTOS ===== */
+  h1{
+    font-family:'Dancing Script',cursive;
+    font-weight:700;
+    font-size:clamp(2rem,9vw,2.75rem);
+    line-height:1.25;
+    text-wrap:balance;
+    text-shadow:0 4px 20px rgba(30,0,50,.45);
+  }
+  .hint{
+    font-size:.95rem;
+    font-weight:500;
+    letter-spacing:.02em;
+    color:var(--ink-soft);
+    line-height:1.5;
+  }
+
+  footer{
+    position:fixed;
+    left:0;right:0;bottom:16px;
+    z-index:1;
+    font-size:.72rem;
+    letter-spacing:.06em;
+    color:var(--ink-soft);
+  }
+
+  /* ===== TELA DE BOT / ACESSO NEGADO ===== */
+  #denied{display:none}
+  body.is-bot main,body.is-bot footer{display:none}
+  body.is-bot #denied{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    align-items:center;
+    z-index:1;
+  }
+  #denied h2{font-family:'Quicksand',sans-serif;font-size:1.35rem;font-weight:600}
+  #denied p{font-size:.9rem;color:var(--ink-soft)}
+
+  @media (prefers-reduced-motion:reduce){
+    .gift,.lid{animation:none}
+  }
+  @media (max-height:560px){
+    .gift{width:140px;height:140px}
+    .gift svg{width:96px;height:96px}
+  }
+</style>
+</head>
+<body>
+
+  <main>
+    <button class="gift" id="giftBtn" type="button" aria-label="Abrir o presente">
+      <!-- presente SVG -->
+      <svg viewBox="0 0 120 120" role="img" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff9ec4"/>
+            <stop offset="1" stop-color="#e34d84"/>
+          </linearGradient>
+          <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffd4e6"/>
+            <stop offset="1" stop-color="#ff9ec4"/>
+          </linearGradient>
+          <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fff3c4"/>
+            <stop offset="1" stop-color="#f7c948"/>
+          </linearGradient>
+        </defs>
+
+        <!-- corpo da caixa -->
+        <rect x="20" y="46" width="80" height="58" rx="8" fill="url(#box)"/>
+        <!-- fita vertical -->
+        <rect x="53" y="46" width="14" height="58" fill="url(#ribbon)"/>
+
+        <g class="lid">
+          <!-- tampa -->
+          <rect x="14" y="32" width="92" height="20" rx="7" fill="url(#top)"/>
+          <rect x="53" y="32" width="14" height="20" fill="url(#ribbon)"/>
+          <!-- laço -->
+          <path d="M60 32C60 32 44 34 39 24c-4-8 6-14 12-9 5 4 9 17 9 17Z" fill="url(#ribbon)"/>
+          <path d="M60 32C60 32 76 34 81 24c4-8-6-14-12-9-5 4-9 17-9 17Z" fill="url(#ribbon)"/>
+          <circle cx="60" cy="31" r="6" fill="#ffe9a8"/>
+        </g>
+      </svg>
+    </button>
+
+    <div>
+      <h1>Clique no presente</h1>
+      <p class="hint" id="hint">Uma surpresa especial está esperando por você</p>
+    </div>
+  </main>
+
+  <section id="denied" aria-live="polite">
+    <h2>Acesso negado</h2>
+    <p>Este conteúdo não está disponível.</p>
+  </section>
+
+  <footer>Todos os Direitos Reservados 2026</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ======================================================
+     1) EDITE AQUI: link de destino
+     ====================================================== */
+  var DESTINO   = 'https://t.me/sollzinhag';
+  var NOVA_ABA  = true; // true = abre em nova aba (_blank)
+
+  /* ======================================================
+     2) Bloqueio de crawlers / bots
+     ====================================================== */
+  var BOTS = /(googlebot|bingbot|slurp|duckduckbot|baiduspider|yandex(bot)?|sogou|exabot|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot|discordbot|slackbot|embedly|quora link preview|pinterest|redditbot|applebot|petalbot|ia_archiver|ahrefsbot|semrushbot|mj12bot|dotbot|screaming frog|python-requests|scrapy|curl|wget|httpclient|axios|okhttp|java\/|go-http-client|phantomjs|headlesschrome|puppeteer|playwright|selenium|bot|crawler|spider|crawl)/i;
+
+  var ua = navigator.userAgent || '';
+  var isBot = BOTS.test(ua) || navigator.webdriver === true || !navigator.languages || navigator.languages.length === 0;
+
+  if (isBot) {
+    document.body.classList.add('is-bot');
+    document.title = 'Acesso negado';
+    return; // nenhum link é exposto ao bot
+  }
+
+  /* ======================================================
+     3) Interação obrigatória antes do redirecionamento
+     ====================================================== */
+  var btn  = document.getElementById('giftBtn');
+  var hint = document.getElementById('hint');
+  var indo = false;
+
+  function abrir(e) {
+    if (e) e.preventDefault();
+    if (indo) return;
+
+    // exige um evento de confiança real (bots sintéticos não têm isTrusted)
+    if (e && e.isTrusted === false) return;
+
+    indo = true;
+    hint.textContent = 'Abrindo sua surpresa...';
+
+    setTimeout(function () {
+      if (NOVA_ABA) {
+        window.open(DESTINO, '_blank', 'noopener,noreferrer');
+        indo = false;
+        hint.textContent = 'Pronto! Confira a nova aba.';
+      } else {
+        window.location.href = DESTINO;
+      }
+    }, 220);
+  }
+
+  // pointerup cobre touch e mouse sem o delay de 300ms
+  btn.addEventListener('pointerup', abrir);
+  btn.addEventListener('click', function (e) {
+    if (e.pointerType === undefined && e.detail === 0) return; // ignora cliques sintéticos
+    abrir(e);
+  });
+  btn.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') abrir(e);
+  });
+})();
+</script>
+</body>
+</html>
